@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-W4SV2JKN');</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Shafa Books</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+
+</head>
+
+<body class="relative min-h-screen">
+
+<!-- BACKGROUND (FIXED & CLEAN) -->
+<div class="fixed inset-0 -z-10">
+  <img src="banner.jpg" class="w-full h-full object-cover">
+  
+  <!-- overlay gradient biar elegan -->
+  <div class="absolute inset-0 bg-gradient-to-br from-white/80 via-white/70 to-white/80"></div>
+</div>
+
+<!-- TOP BAR -->
+<div class="bg-gray-100 text-sm px-8 py-2 flex justify-between items-center">
+  <p class="text-gray-600">📚 Online Bookstore Terpercaya di Indonesia</p>
+  <div class="space-x-4">
+    <a href="Login Akun.html" class="hover:underline">Log In</a>
+    <a href="Account.html" class="hover:underline">My Account</a>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<div class="bg-white px-8 py-4 flex items-center justify-between shadow">
+
+  <div class="flex items-center gap-3">
+    <img src="logo.png" class="w-10">
+    <h1 class="text-xl font-semibold">Shafa Books</h1>
+  </div>
+
+  <div class="flex w-1/2">
+    <input type="text" placeholder="Search for books"
+    class="w-full border rounded-l-full px-4 py-2 focus:outline-none">
+    <button class="bg-blue-600 text-white px-5 rounded-r-full">🔍</button>
+  </div>
+
+</div>
+
+<!-- MENU -->
+<div class="bg-[#1f5d57] text-white px-8 py-3 flex gap-10">
+  <a href="index.html" class="hover:underline">Browse Categories</a>
+  <a href="tentang.html" class="hover:underline">Tentang Kami</a>
+  <a href="faq.html" class="hover:underline">FAQ</a>
+</div>
+
+<!-- LOGIN BOX -->
+<div class="flex items-center justify-center min-h-[70vh]">
+
+  <div class="bg-white/90 backdrop-blur-md p-8 rounded-2xl shadow-xl w-[360px]">
+
+    <h2 class="text-2xl font-bold text-center mb-6">Login / Register</h2>
+
+    <input id="email" type="email" placeholder="Email"
+    class="w-full border px-3 py-2 mb-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+    <input id="password" type="password" placeholder="Password"
+    class="w-full border px-3 py-2 mb-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+    <button onclick="login()" 
+    class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-lg mb-2 transition">
+    Masuk
+    </button>
+
+    <button onclick="register()" 
+    class="w-full bg-gray-800 hover:bg-black text-white py-2 rounded-lg transition">
+    Daftar
+    </button>
+
+  </div>
+
+</div>
+
+<!-- SCRIPT -->
+<script>
+function login(){
+  let email = document.getElementById("email").value;
+  let pass = document.getElementById("password").value;
+
+  if(email && pass){
+    localStorage.setItem("userEmail", email);
+    alert("Login berhasil!");
+    window.location.href = "account.html";
+  } else {
+    alert("Isi dulu email & password!");
+  }
+}
+
+function register(){
+  let email = document.getElementById("email").value;
+  let pass = document.getElementById("password").value;
+
+  if(email && pass){
+    localStorage.setItem("userEmail", email);
+    alert("Akun berhasil dibuat!");
+    window.location.href = "account.html";
+  } else {
+    alert("Isi dulu data!");
+  }
+}
+</script>
+
+</body>
+</html>
